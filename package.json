@@ -24,8 +24,8 @@
     "web-vitals": "^1.0.1"
   },
   "scripts": {
-    "start": "react-scripts start",
-    "build": "react-scripts build",
+    "start": "node scripts/cra.js start",
+    "build": "node scripts/cra.js build",
     "test": "react-scripts test",
     "eject": "react-scripts eject"
   },
